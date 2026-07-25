@@ -33,7 +33,7 @@ The complete topology — MedConnect campus (VLANs 10–60 across MLS-1/MLS-2 an
 
 > 📌 *Add the topology screenshot here, e.g.* `docs/topology.png`
 > ```md
-> ![MedConnect Topology](docs/topology.png)<img width="566" height="278" alt="image" src="https://github.com/user-attachments/assets/087683a8-7233-4784-a391-9ddfeeff7d33" />
+> ![MedConnect Topology](docs/topology.png)
 
 > ```
 
