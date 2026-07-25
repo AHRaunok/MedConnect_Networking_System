@@ -32,7 +32,8 @@ The complete topology — MedConnect campus (VLANs 10–60 across MLS-1/MLS-2 an
 
 > 📌 *Add the topology screenshot here, e.g.* `docs/topology.png`
 > ```md
-> ![MedConnect Topology](docs/topology.png)
+> ![MedConnect Topology](docs/topology.png)<img width="566" height="278" alt="image" src="https://github.com/user-attachments/assets/087683a8-7233-4784-a391-9ddfeeff7d33" />
+
 > ```
 
 **Design highlight:** every access switch trunks all six VLANs up to its multilayer switch, while MLS-1 and MLS-2 exchange Server-Farm (VLAN 50) traffic over a dedicated inter-switch trunk — keeping department traffic isolated while still giving every zone reachability to shared hospital services.
