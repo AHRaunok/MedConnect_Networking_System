@@ -1,3 +1,4 @@
+<img width="1132" height="556" alt="topology" src="https://github.com/user-attachments/assets/8dc66b81-1d42-4f84-b824-6f5b98771eaf" />
 # 🏥 MedConnect — Integrated Smart Hospital Network
 
 **Secure Medical Network Infrastructure Design & Implementation using Cisco Packet Tracer**
