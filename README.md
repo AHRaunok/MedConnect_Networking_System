@@ -1,4 +1,3 @@
-<img width="1132" height="556" alt="topology" src="https://github.com/user-attachments/assets/8dc66b81-1d42-4f84-b824-6f5b98771eaf" />
 # 🏥 MedConnect — Integrated Smart Hospital Network
 
 **Secure Medical Network Infrastructure Design & Implementation using Cisco Packet Tracer**
@@ -31,11 +30,7 @@ Modern healthcare systems demand a secure, fast, and highly resilient network to
 
 The complete topology — MedConnect campus (VLANs 10–60 across MLS-1/MLS-2 and six access switches, R2↔R3 remote clinic link) plus the Internet-access simulation segment on R1-ISP.
 
-> 📌 *Add the topology screenshot here, e.g.* `docs/topology.png`
-> ```md
-> ![MedConnect Topology](docs/topology.png)
-
-> ```
+![MedConnect Topology](docs/topology.jpg)
 
 **Design highlight:** every access switch trunks all six VLANs up to its multilayer switch, while MLS-1 and MLS-2 exchange Server-Farm (VLAN 50) traffic over a dedicated inter-switch trunk — keeping department traffic isolated while still giving every zone reachability to shared hospital services.
 
